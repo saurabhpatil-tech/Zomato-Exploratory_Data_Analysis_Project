@@ -81,17 +81,6 @@ Exploratory data analysis of a Zomato restaurant dataset using Python. The proje
 └── README.md
 ```
 
-## How to Run
-
-```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
-pip install pandas numpy matplotlib seaborn jupyter
-jupyter notebook zomato_EDA_project.ipynb
-```
-
-Keep `zomato_data.csv` in the same folder as the notebook.
-
 ## Next Steps
 
 - Assign each restaurant a single category before reporting category totals
