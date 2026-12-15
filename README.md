@@ -81,14 +81,8 @@ Exploratory data analysis of a Zomato restaurant dataset using Python. The proje
 └── README.md
 ```
 
-## Next Steps
-
-- Assign each restaurant a single category before reporting category totals
-- Flag or exclude ratings with zero or very few votes
-- Report medians alongside means for votes, and use a log scale for vote charts
-- Fit a model with category, votes and cost together to separate the effect of online ordering from popularity
-- Add location and cuisine fields, if available, to explain why Dining ratings are lower
-
 ## Author
 
-**Saurabh Patil** · [LinkedIn](https://www.linkedin.com/in/saurabh-patil-0470843b1) 
+**Saurabh Patil** 
+
+· [LinkedIn](https://www.linkedin.com/in/saurabh-patil-0470843b1) 
